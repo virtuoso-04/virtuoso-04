@@ -31,7 +31,7 @@ brightness and keyboard light, with haptic ticks and palm protection.
 Built in Swift, shipped as a DMG through GitHub Actions.
 
 <p align="center">
-  <a href="https://github.com/virtuoso-04/Slip/releases/latest/download/Slip-v0.7.1.dmg"><img src="https://img.shields.io/badge/Download-Slip.dmg-f59e0b?style=for-the-badge" alt="Download Slip.dmg"></a>
+  <a href="https://github.com/virtuoso-04/Slip/releases/latest/download/Slip.dmg"><img src="https://img.shields.io/badge/Download-Slip.dmg-f59e0b?style=for-the-badge" alt="Download Slip.dmg"></a>
   <a href="https://github.com/virtuoso-04/Slip"><img src="https://img.shields.io/github/stars/virtuoso-04/Slip?style=for-the-badge" alt="Slip stars"></a>
 </p>
 
